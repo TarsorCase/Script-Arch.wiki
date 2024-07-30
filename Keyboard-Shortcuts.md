@@ -61,5 +61,3 @@ Here is a list of all the hotkeys configured in my dotfiles so you can manage an
 |Swap windows|`super` + `shift` + `[Left,Down,Up,Right]`|
 |Switch workspace|`super` + `[Left,Right]`|
 
-
-Under constructio, press F1 to see all keybindings.
